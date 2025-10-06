@@ -1,4 +1,4 @@
-**Identificador de Neumonía. **
+**Identificador de Neumonía.**
 
 Desarrolladores: 
 Santiago Holguín Mesa. 
